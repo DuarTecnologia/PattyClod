@@ -27,6 +27,55 @@ body:after{width:540px;height:540px;right:-340px;bottom:0;background:radial-grad
 .custom-order-note strong{font-family:"Libre Caslon Display",Georgia,serif;font-size:30px;color:#293f25;line-height:1.15}
 .custom-order-note p{margin:8px 0 0;font-size:16px;font-weight:700;color:#62572d}
 @media(max-width:600px){.custom-order-note{margin:24px 0;padding:19px 17px;gap:13px}.custom-order-note .note-icon{flex-basis:44px;width:44px;height:44px;font-size:22px}.custom-order-note strong{font-size:24px}.custom-order-note p{font-size:14px}}
+
+/* Atmosfera em movimento: gradientes orgânicos, sutis e responsivos */
+body{
+  background-color:var(--paper);
+  background-image:
+    radial-gradient(ellipse at 12% 18%,rgba(196,210,163,.30) 0%,transparent 34%),
+    radial-gradient(ellipse at 88% 72%,rgba(213,197,145,.25) 0%,transparent 38%),
+    radial-gradient(ellipse at 52% 42%,rgba(255,255,255,.62) 0%,transparent 52%);
+  background-size:180% 180%;
+  animation:softAtmosphere 42s ease-in-out infinite alternate;
+}
+body:before,body:after{
+  position:fixed;z-index:-1;pointer-events:none;border-radius:50%;
+  filter:blur(12px);will-change:transform;opacity:.27;
+}
+body:before{
+  width:min(54vw,560px);height:min(54vw,560px);top:6%;left:-24%;
+  background:radial-gradient(circle,rgba(164,185,126,.72) 0%,rgba(210,218,178,.36) 42%,transparent 72%);
+  animation:softFloatA  thirtySeconds ease-in-out infinite alternate;
+}
+body:after{
+  width:min(62vw,640px);height:min(62vw,640px);right:-30%;bottom:2%;
+  background:radial-gradient(circle,rgba(199,177,117,.55) 0%,rgba(232,220,177,.34) 43%,transparent 72%);
+  animation:softFloatB  fortySeconds ease-in-out infinite alternate;
+}
+@keyframes softAtmosphere{
+  0%{background-position:0% 10%}
+  50%{background-position:55% 45%}
+  100%{background-position:100% 90%}
+}
+@keyframes softFloatA{
+  0%{transform:translate3d(0,0,0) scale(.92)}
+  50%{transform:translate3d(7vw,5vh,0) scale(1.08)}
+  100%{transform:translate3d(3vw,12vh,0) scale(1)}
+}
+@keyframes softFloatB{
+  0%{transform:translate3d(0,0,0) scale(1)}
+  50%{transform:translate3d(-8vw,-7vh,0) scale(.90)}
+  100%{transform:translate3d(-3vw,-13vh,0) scale(1.08)}
+}
+@media(max-width:600px){
+  body:before{width:82vw;height:82vw;left:-48%;top:12%;opacity:.22}
+  body:after{width:88vw;height:88vw;right:-52%;bottom:8%;opacity:.20}
+}
+@media(prefers-reduced-motion:reduce){
+  body{animation:none;background-position:center}
+  body:before,body:after{animation:none}
+}
+
 </style></head><body>
 <header><a class="brand" href="#inicio" aria-label="Arte da Patty e Clod, início"><img class="brand-logo" src="imagens/logo-original.webp" alt="Logo original Arte da Patty & Clod"><span><strong>Patty & Clod</strong><small>Mini jardins e arte em madeira</small></span></a><nav aria-label="Menu principal"><a href="#criacao">Nossas criações</a><a href="#essencia">Nossa história</a><a class="contact wa" href="#">Vamos conversar ↗</a></nav></header>
 <main id="inicio"><section class="hero"><div><div class="eyebrow">Patty &amp; Clod</div><h1>Mini jardins e <em>peças artesanais</em></h1><p class="intro">Cada peça é única. Escolha uma criação como inspiração para a sua encomenda.</p><div class="hero-actions"><a class="btn btn-outline" href="#criacao">Ver criações <span aria-hidden="true">↓</span></a><a class="btn wa" href="https://wa.me/5515988020492">Pedir pelo WhatsApp <span aria-hidden="true">↗</span></a></div></div><div class="hero-art"><img src="imagens/jardim-de-suculentas.webp" alt="Mini jardim de suculentas em uma caixa artesanal de madeira" fetchpriority="high"><div class="seal">MADEIRA<b>&</b>NATUREZA<br>com afeto</div></div></section>
