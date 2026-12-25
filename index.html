@@ -101,9 +101,21 @@ body:after{
   .brand small{font-size:7px;letter-spacing:1.3px}
 }
 
+
+/* Apresentação automática das criações na imagem principal */
+.hero-showcase{position:relative;overflow:visible}
+.hero-showcase>img{transition:opacity .55s ease;will-change:opacity}
+.hero-showcase>img.is-changing{opacity:.12}
+.hero-slide-controls{position:absolute;right:28px;bottom:28px;z-index:2;display:flex;align-items:center;gap:12px;padding:7px 10px;border:1px solid #d8cfaa;border-radius:30px;background:rgba(255,250,232,.94);box-shadow:0 5px 18px #263b2018}
+.hero-slide-controls button{display:grid;place-items:center;width:32px;height:32px;border:0;border-radius:50%;background:#274723;color:#fff8e4;font-size:24px;line-height:1;cursor:pointer;transition:background .2s,transform .2s}
+.hero-slide-controls button:hover{background:#52683b;transform:scale(1.06)}
+.hero-slide-controls span{min-width:48px;text-align:center;font-size:10px;font-weight:700;letter-spacing:1px;color:#33472c;font-variant-numeric:tabular-nums}
+@media(max-width:800px){.hero-slide-controls{right:18px;bottom:18px;gap:8px}.hero-slide-controls button{width:30px;height:30px}}
+@media(prefers-reduced-motion:reduce){.hero-showcase>img{transition:none}}
+
 </style></head><body>
 <header><a class="brand" href="#inicio" aria-label="Arte da Patty e Clod, início"><img class="brand-logo" src="imagens/logo-original.webp" alt="Logo original Arte da Patty & Clod"><span><strong>Patty & Clod</strong><small>Mini jardins e arte em madeira</small></span></a><nav aria-label="Menu principal"><a href="#criacao">Nossas criações</a><a href="#essencia">Nossa história</a><a class="contact wa" href="#">Vamos conversar ↗</a></nav></header>
-<main id="inicio"><section class="hero"><div><div class="eyebrow">Patty &amp; Clod</div><h1>Mini jardins e <em>peças artesanais</em></h1><p class="intro">Cada peça é única. Escolha uma criação como inspiração para a sua encomenda.</p><div class="hero-actions"><a class="btn btn-outline" href="#criacao">Ver criações <span aria-hidden="true">↓</span></a><a class="btn wa" href="https://wa.me/5515988020492">Pedir pelo WhatsApp <span aria-hidden="true">↗</span></a></div></div><div class="hero-art"><img src="imagens/jardim-de-suculentas.webp" alt="Mini jardim de suculentas em uma caixa artesanal de madeira" fetchpriority="high"><div class="seal">MADEIRA<b>&</b>NATUREZA<br>com afeto</div></div></section>
+<main id="inicio"><section class="hero"><div><div class="eyebrow">Patty &amp; Clod</div><h1>Mini jardins e <em>peças artesanais</em></h1><p class="intro">Cada peça é única. Escolha uma criação como inspiração para a sua encomenda.</p><div class="hero-actions"><a class="btn btn-outline" href="#criacao">Ver criações <span aria-hidden="true">↓</span></a><a class="btn wa" href="https://wa.me/5515988020492">Pedir pelo WhatsApp <span aria-hidden="true">↗</span></a></div></div><div class="hero-art hero-showcase"><img id="heroSlideImage" src="imagens/jardim-de-suculentas.webp" alt="Mini jardim artesanal da Patty & Clod" fetchpriority="high"><div class="seal">MADEIRA<b>&</b>NATUREZA<br>com afeto</div><div class="hero-slide-controls" aria-label="Controles da apresentação"><button type="button" id="heroPrev" aria-label="Foto anterior">‹</button><span id="heroSlideCount" aria-live="polite">01 / 12</span><button type="button" id="heroNext" aria-label="Próxima foto">›</button></div></div></section>
 <div class="ribbon"><span>Feito à mão</span><span>Beleza nos detalhes</span><span>Natureza por perto</span></div>
 <section class="collection" id="criacao"><div class="section-head"><div><div class="eyebrow">Nosso pequeno universo</div><h2>Cada peça, um cantinho<br>cheio de vida.</h2></div><p>Casinhas, suculentas e detalhes em madeira que transformam pequenos espaços em boas histórias.</p></div><aside class="custom-order-note" aria-label="Pedidos personalizados"><span class="note-icon" aria-hidden="true">✿</span><div class="custom-order-copy"><strong>Tem uma ideia especial?</strong><p>Para pedidos personalizados, consulte nossos valores.</p><a class="custom-order-whatsapp" href="https://wa.me/5515988020492?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20os%20valores%20para%20um%20pedido%20personalizado." target="_blank" rel="noopener noreferrer">Consultar pelo WhatsApp <span aria-hidden="true">↗</span></a></div></aside><div class="filters" role="group" aria-label="Filtrar criações"><button class="active" data-filter="all" aria-pressed="true">Todas as criações</button><button data-filter="jardim" aria-pressed="false">Mini jardins</button><button data-filter="casa" aria-pressed="false">Casinhas de madeira</button><button data-filter="decor" aria-pressed="false">Decoração</button></div><div class="grid" id="gallery"></div><p class="collection-note">Cada peça é feita à mão e tem detalhes próprios. Podemos reproduzir a ideia de uma criação do catálogo em uma nova peça, com as variações naturais da madeira, das plantas e do trabalho artesanal.</p></section>
 <section class="story" id="essencia"><div class="story-visual"><img src="imagens/foto1.webp" alt="Mini jardim artesanal com casinha azul, suculentas e ponte de madeira" loading="lazy"><span class="photo-caption">Pequenos cenários. Muito significado.</span></div><div><div class="eyebrow">A essência de Patty & Clod</div><h2>Nunca é tarde<br>para descobrir um talento.</h2><p>A arte pode surgir em qualquer momento da vida. Um novo olhar, uma ideia ou a vontade de criar podem revelar um talento e abrir espaço para novas possibilidades.</p><p>Na Arte da Patty & Clod, madeira e natureza se encontram em peças feitas à mão. Casinhas, mini jardins e suculentas compõem pequenos cenários que valorizam a beleza dos detalhes.</p><blockquote>“Nunca é tarde para descobrir o que suas mãos são capazes de criar.”</blockquote><p>Cada criação é uma forma de transformar materiais em algo especial: peças com personalidade, cuidado e significado, para decorar, presentear e encantar.</p></div></section>
@@ -114,6 +126,37 @@ const images={"casinha-azul-congregacao-crista-original":"imagens/casinha-azul-c
 
 const phone='5515988020492';const wa=t=>'https://wa.me/'+phone+'?text='+encodeURIComponent(t);document.querySelectorAll('.wa').forEach(a=>{a.href=wa('Olá! Conheci o site da Patty & Clod e gostaria de pedir um orçamento para uma peça artesanal.');a.target='_blank';a.rel='noopener noreferrer'});
 const pieces=[["casinha-azul-congregacao-crista-original","Casinha azul da fé","Uma criação especial em madeira, inspirada na arquitetura da Congregação Cristã no Brasil.","casa",false],["colecao-mini-jardins-casinhas-original","Coleção de mini jardins","Três pequenos cenários artesanais que combinam casinhas, madeira e natureza.","jardim",false],["foto9","Jardineira rústica","Suculentas de vários tons em uma jardineira de madeira com acabamentos em corda.","jardim",false],["foto10","Jardim com monge","Suculentas sobre pedras brancas em uma caixa de madeira com um pequeno monge.","jardim",false],["foto11","Jardineira suspensa","Suculentas em uma jardineira suspensa por cordões de contas em uma moldura de madeira.","decor",false],["chale","Chalé com suculentas","Mini jardim artesanal com casinha e suculentas.","casa",false],["foto2", "Casinha azul", "Um jardim de suculentas cheio de afeto.", "casa", false], ["foto4", "Um cantinho de natureza", "Casinha amarela entre suculentas.", "casa", false], ["foto5", "Natureza em balanço", "Madeira e verde em uma composição suspensa.", "decor", false], ["foto6", "Jardim de cactos", "Cactos e pedras em um cenário artesanal.", "jardim", false], ["foto7", "Vila de encantos", "Pequenas casinhas sobre madeira rústica.", "decor", false], ["foto8", "Refúgio em miniatura", "Madeira e verde em harmonia.", "casa", false]];
+
+/* Carrossel da primeira dobra: percorre todas as fotos cadastradas na galeria */
+const heroSlideImage=document.querySelector('#heroSlideImage');
+const heroSlideCount=document.querySelector('#heroSlideCount');
+const heroSlides=pieces.map(([key,name])=>({src:images[key],name})).filter(item=>item.src);
+let heroSlideIndex=-1;
+let heroTimer;
+function showHeroSlide(index){
+  if(!heroSlides.length)return;
+  heroSlideIndex=(index+heroSlides.length)%heroSlides.length;
+  const slide=heroSlides[heroSlideIndex];
+  heroSlideImage.classList.add('is-changing');
+  window.setTimeout(()=>{
+    heroSlideImage.src=slide.src;
+    heroSlideImage.alt=slide.name+' — criação artesanal da Patty & Clod';
+    heroSlideCount.textContent=String(heroSlideIndex+1).padStart(2,'0')+' / '+String(heroSlides.length).padStart(2,'0');
+    heroSlideImage.onload=()=>heroSlideImage.classList.remove('is-changing');
+    if(heroSlideImage.complete)heroSlideImage.classList.remove('is-changing');
+  },220);
+}
+function restartHeroTimer(){window.clearInterval(heroTimer);heroTimer=window.setInterval(()=>showHeroSlide(heroSlideIndex+1),4800)}
+document.querySelector('#heroPrev').addEventListener('click',()=>{showHeroSlide(heroSlideIndex-1);restartHeroTimer()});
+document.querySelector('#heroNext').addEventListener('click',()=>{showHeroSlide(heroSlideIndex+1);restartHeroTimer()});
+const heroShowcase=document.querySelector('.hero-showcase');
+heroShowcase.addEventListener('mouseenter',()=>window.clearInterval(heroTimer));
+heroShowcase.addEventListener('mouseleave',restartHeroTimer);
+heroShowcase.addEventListener('focusin',()=>window.clearInterval(heroTimer));
+heroShowcase.addEventListener('focusout',restartHeroTimer);
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){showHeroSlide(0);restartHeroTimer()}
+else{showHeroSlide(0)}
+
 const gallery=document.querySelector('#gallery');pieces.forEach(([img,name,desc,category,sold])=>{const el=document.createElement('article');el.className='piece';el.dataset.category=category;el.innerHTML=`<div class="photo">${sold?'<span class="sold">Peça vendida · inspiração</span>':''}<img src="${images[img]}" alt="${name}, criação artesanal da Arte da Patty & Clod" loading="lazy"><button aria-label="Ampliar foto: ${name}">↗</button></div><h3>${name}</h3><p>${desc}</p><a href="${wa('Olá! Gostaria de um orçamento para uma peça inspirada em “'+name+'”, que vi no site da Patty & Clod.')}" target="_blank" rel="noopener noreferrer">Quero uma peça inspirada nesta ↗</a>`;gallery.append(el);el.querySelector('button').onclick=()=>{const d=document.querySelector('dialog');d.querySelector('img').src=images[img];d.querySelector('img').alt=name;d.querySelector('p').textContent=name;d.showModal()}});
 document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b?'true':'false')});document.querySelectorAll('.piece').forEach(x=>x.hidden=b.dataset.filter!=='all'&&b.dataset.filter!==x.dataset.category)});const dialog=document.querySelector('dialog');dialog.querySelector('button').onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('revealed');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.piece').forEach((el,i)=>{el.style.animationDelay=(i%3)*90+'ms';observer.observe(el)});
