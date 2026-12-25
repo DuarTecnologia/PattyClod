@@ -113,6 +113,64 @@ body:after{
 @media(max-width:800px){.hero-slide-controls{right:18px;bottom:18px;gap:8px}.hero-slide-controls button{width:30px;height:30px}}
 @media(prefers-reduced-motion:reduce){.hero-showcase>img{transition:none}}
 
+
+/* Moldura contemporânea para o slideshow principal */
+.hero-art.hero-showcase{
+  padding:12px;
+  border:1px solid rgba(151,139,83,.24);
+  border-radius:26px;
+  background:linear-gradient(145deg,#f3edcf 0%,#e8dfb9 100%);
+  box-shadow:0 24px 60px rgba(54,65,34,.13),0 5px 16px rgba(54,65,34,.07);
+  overflow:hidden;
+  isolation:isolate;
+  transform:translateZ(0);
+}
+.hero-art.hero-showcase:before{display:none}
+.hero-art.hero-showcase>img{
+  display:block;
+  width:100%;
+  height:540px;
+  padding:0;
+  border:1px solid rgba(255,255,255,.55);
+  border-radius:17px;
+  object-fit:contain;
+  background:#f8f3df;
+  box-shadow:0 3px 14px rgba(44,52,30,.08);
+  transition:opacity .5s ease,transform .8s cubic-bezier(.2,.7,.2,1);
+}
+.hero-art.hero-showcase>img.is-changing{opacity:0;transform:scale(1.018)}
+.hero-slide-controls{
+  right:24px;bottom:24px;
+  gap:8px;padding:7px;
+  border:1px solid rgba(255,255,255,.72);
+  border-radius:999px;
+  background:rgba(255,252,239,.78);
+  box-shadow:0 8px 26px rgba(34,48,28,.18);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+.hero-slide-controls button{
+  width:40px;height:40px;
+  border:1px solid rgba(255,255,255,.2);
+  background:#29482b;
+  font-size:23px;
+  box-shadow:0 2px 7px rgba(24,40,22,.15);
+}
+.hero-slide-controls button:hover{background:#506b3d;transform:translateY(-1px) scale(1.04)}
+.hero-slide-controls button:active{transform:scale(.96)}
+@media(max-width:800px){
+  .hero-art.hero-showcase{padding:8px;border-radius:21px}
+  .hero-art.hero-showcase>img{height:450px;border-radius:14px}
+  .hero-slide-controls{right:17px;bottom:17px}
+  .hero-slide-controls button{width:36px;height:36px}
+}
+@media(max-width:420px){
+  .hero-art.hero-showcase>img{height:370px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-art.hero-showcase>img{transition:none}
+}
+
 </style></head><body>
 <header><a class="brand" href="#inicio" aria-label="Arte da Patty e Clod, início"><img class="brand-logo" src="imagens/logo-original.webp" alt="Logo original Arte da Patty & Clod"><span><strong>Patty & Clod</strong><small>Mini jardins e arte em madeira</small></span></a><nav aria-label="Menu principal"><a href="#criacao">Nossas criações</a><a href="#essencia">Nossa história</a><a class="contact wa" href="#">Vamos conversar ↗</a></nav></header>
 <main id="inicio"><section class="hero"><div><div class="eyebrow">Patty &amp; Clod</div><h1>Mini jardins e <em>peças artesanais</em></h1><p class="intro">Cada peça é única. Escolha uma criação como inspiração para a sua encomenda.</p><div class="hero-actions"><a class="btn btn-outline" href="#criacao">Ver criações <span aria-hidden="true">↓</span></a><a class="btn wa" href="https://wa.me/5515988020492">Pedir pelo WhatsApp <span aria-hidden="true">↗</span></a></div></div><div class="hero-art hero-showcase"><img id="heroSlideImage" src="imagens/jardim-de-suculentas.webp" alt="Mini jardim artesanal da Patty & Clod" fetchpriority="high"><div class="hero-slide-controls" aria-label="Controles da apresentação"><button type="button" id="heroPrev" aria-label="Foto anterior">‹</button><button type="button" id="heroNext" aria-label="Próxima foto">›</button></div></div></section>
